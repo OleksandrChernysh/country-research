@@ -57,7 +57,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=-8.6705&longitude=115.2126&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -65,7 +65,7 @@
     "requirement": "visa on arrival",
     "requirement_type": "visa_on_arrival",
     "visa_free_days": null,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -73,5 +73,72 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "blocked",
   "main_religion": "islam",
-  "main_religion_pct": 87.0
+  "main_religion_pct": 87.0,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 27,
+    "reference_city_match": {
+      "slug": "denpasar-bali-indonesia",
+      "name": "Denpasar",
+      "url": "https://nomads.com/denpasar",
+      "overall_score": 3.41,
+      "cost_for_nomad_usd_per_month": 2401,
+      "cost_for_expat_usd_per_month": 2292,
+      "cost_for_local_usd_per_month": 1361,
+      "cost_for_family_usd_per_month": 4762,
+      "rent_1br_center_usd_per_month": 1388,
+      "coworking_usd_per_month": 110,
+      "internet_mbps": 11,
+      "safety_score_0_to_5": 3,
+      "cleanliness_score_0_to_5": 1.27,
+      "fun_score_0_to_5": 1,
+      "nightlife_score_0_to_5": 1,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 1.65,
+      "english_speaking_score_0_to_5": 3,
+      "lgbt_friendly_score_0_to_5": 1,
+      "female_friendly_score_0_to_5": 2,
+      "has_remote_work_visa": true,
+      "ac_households_percent": 9,
+      "ac_availability_score_1_to_5": 4,
+      "tax_revenue_percent_of_gdp": 10.3,
+      "population": 2336145
+    },
+    "top_cities": [
+      {
+        "name": "Uluwatu",
+        "slug": "uluwatu-bali-indonesia",
+        "url": "https://nomads.com/uluwatu",
+        "overall_score": 4.44,
+        "cost_for_nomad_usd_per_month": 2554,
+        "cost_for_expat_usd_per_month": 2639,
+        "rent_1br_center_usd_per_month": 1750,
+        "internet_mbps": 19,
+        "safety_score_0_to_5": 2.9
+      },
+      {
+        "name": "Ubud",
+        "slug": "ubud-bali-indonesia",
+        "url": "https://nomads.com/ubud",
+        "overall_score": 4.22,
+        "cost_for_nomad_usd_per_month": 1958,
+        "cost_for_expat_usd_per_month": 1863,
+        "rent_1br_center_usd_per_month": 1170,
+        "internet_mbps": 14,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Seminyak",
+        "slug": "seminyak-bali-indonesia",
+        "url": "https://nomads.com/seminyak",
+        "overall_score": 3.84,
+        "cost_for_nomad_usd_per_month": 1642,
+        "cost_for_expat_usd_per_month": 2500,
+        "rent_1br_center_usd_per_month": 1463,
+        "internet_mbps": 11,
+        "safety_score_0_to_5": 2.9
+      }
+    ]
+  }
 }

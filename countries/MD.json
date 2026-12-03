@@ -93,7 +93,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=47.0105&longitude=28.8638&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "fallback_budget": {
@@ -108,7 +108,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -127,5 +127,60 @@
     "tax_free_months": 6
   },
   "main_religion": "christianity",
-  "main_religion_pct": 99.3
+  "main_religion_pct": 99.3,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 1,
+    "reference_city_match": {
+      "slug": "chisinau-moldova",
+      "name": "Chisinau",
+      "url": "https://nomads.com/chisinau",
+      "overall_score": 3.3,
+      "cost_for_nomad_usd_per_month": 2659,
+      "cost_for_expat_usd_per_month": 1885,
+      "cost_for_local_usd_per_month": 873,
+      "cost_for_family_usd_per_month": 3056,
+      "rent_1br_center_usd_per_month": 667,
+      "coworking_usd_per_month": 88,
+      "internet_mbps": 10,
+      "safety_score_0_to_5": 2.92,
+      "cleanliness_score_0_to_5": 1.85,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 2,
+      "healthcare_score_0_to_5": 1.63,
+      "english_speaking_score_0_to_5": 3,
+      "lgbt_friendly_score_0_to_5": 2,
+      "female_friendly_score_0_to_5": 2,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 30.6,
+      "population": 422257
+    },
+    "top_cities": [
+      {
+        "name": "Chisinau",
+        "slug": "chisinau-moldova",
+        "url": "https://nomads.com/chisinau",
+        "overall_score": 3.3,
+        "cost_for_nomad_usd_per_month": 2659,
+        "cost_for_expat_usd_per_month": 1885,
+        "rent_1br_center_usd_per_month": 667,
+        "internet_mbps": 10,
+        "safety_score_0_to_5": 2.92
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Chisinau?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 632.7,
+    "rent_1br_center_eur": 636.14,
+    "rent_1br_outside_eur": 414.55,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

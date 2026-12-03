@@ -20,6 +20,30 @@ def load_json(path: str, default):
         return json.load(fh)
 
 
+def rent_str(c: dict) -> str:
+    tcm_rent = (c.get("tax_calc_model") or {}).get("rent_eur")
+    fb_rent = (c.get("fallback_budget") or {}).get("rent_eur")
+    local_part = f"€{tcm_rent}" if tcm_rent is not None else (f"€{str(fb_rent).lstrip('~€')}" if fb_rent else "—")
+
+    num = c.get("numbeo") or {}
+    n_out = num.get("rent_1br_outside_eur")
+    n_ctr = num.get("rent_1br_center_eur")
+    if n_out is not None and n_ctr is not None:
+        num_part = f"€{round(n_out)}–{round(n_ctr)}"
+    elif n_ctr is not None or n_out is not None:
+        num_part = f"€{round(n_ctr if n_ctr is not None else n_out)}"
+    else:
+        num_part = "—"
+
+    nom = c.get("nomads_com") or {}
+    m = nom.get("reference_city_match") or (nom.get("top_cities") or [{}])[0]
+    nom_rent = m.get("rent_1br_center_usd_per_month") if isinstance(m, dict) else None
+    nom_city = m.get("name") if isinstance(m, dict) else None
+    nom_part = f"${nom_rent} ({nom_city})" if nom_rent is not None else "—"
+
+    return f"{local_part} / {num_part} / {nom_part}"
+
+
 def row_str(c: dict, pos: int) -> str:
     w = c.get("weather", {})
     ann = w.get("annual_mean_c", "—")
@@ -27,13 +51,14 @@ def row_str(c: dict, pos: int) -> str:
     lb = "🟢" if c.get("low_budget_country") else "—"
     rel = c.get("main_religion", "—")
     v = c.get("visa_ua", {}).get("requirement", "—")
+    rent = rent_str(c)
     b = c.get("score_breakdown", {})
     brk = f"{b.get('budget',0)}/{b.get('climate',0)}/{b.get('legal',0)}/{b.get('tax',0)}/{b.get('medicine',0)}"
     elig = "✅" if c.get("eligible", True) else f"❌ ({', '.join(c.get('ineligible_reasons', [])) or 'ineligible'})"
     return (
         f"| {pos} | `{c['code']}` | [{c['name']}](../countries/{c['code']}.json) | "
         f"{elig} | **{c.get('auto_score', 0)}** (`{brk}`) | #{c.get('ai_rank', '—')} | "
-        f"{lb} | `{rel}` | `{v}` | {ann}° / {win}° |"
+        f"{lb} | `{rel}` | `{v}` | {rent} | {ann}° / {win}° |"
     )
 
 
@@ -61,8 +86,8 @@ def main():
     lines += [
         "## 1. Script Ranking (`score_countries.py`)",
         "",
-        "| Script # | Code | Country | Eligible | Score (`B/C/L/T/M`) | AI # | Low Budget | Religion | Visa UA | Weather (Ann/Win) |",
-        "|---:|:---:|---|---:|---:|---:|:---:|:---:|:---:|---:|",
+        "| Script # | Code | Country | Eligible | Score (`B/C/L/T/M`) | AI # | Low Budget | Religion | Visa UA | Rent 1BR (Local / Numbeo Out–Ctr / Nomads) | Weather (Ann/Win) |",
+        "|---:|:---:|---|---:|---:|---:|:---:|:---:|:---:|---|---:|",
     ]
     for c in by_script:
         lines.append(row_str(c, c["auto_rank"]))
@@ -77,8 +102,8 @@ def main():
             "",
             "## 2. AI Ranking (`output/ai_rankings.json`)",
             "",
-            "| AI # | Code | Country | Eligible | Script Score (`B/C/L/T/M`) | AI # | Low Budget | Religion | Visa UA | Weather (Ann/Win) |",
-            "|---:|:---:|---|---:|---:|---:|:---:|:---:|:---:|---:|",
+            "| AI # | Code | Country | Eligible | Script Score (`B/C/L/T/M`) | AI # | Low Budget | Religion | Visa UA | Rent 1BR (Local / Numbeo Out–Ctr / Nomads) | Weather (Ann/Win) |",
+            "|---:|:---:|---|---:|---:|---:|:---:|:---:|:---:|---|---:|",
         ]
         for c in by_ai:
             lines.append(row_str(c, c["ai_rank"]))
@@ -87,8 +112,8 @@ def main():
             "",
             "## 3. Combined Final Table (50% Script + 50% AI)",
             "",
-            "| Final # | Code | Country | Eligible | Script Score (`B/C/L/T/M`) | AI # | Low Budget | Religion | Visa UA | Weather (Ann/Win) |",
-            "|---:|:---:|---|---:|---:|---:|:---:|:---:|:---:|---:|",
+            "| Final # | Code | Country | Eligible | Script Score (`B/C/L/T/M`) | AI # | Low Budget | Religion | Visa UA | Rent 1BR (Local / Numbeo Out–Ctr / Nomads) | Weather (Ann/Win) |",
+            "|---:|:---:|---|---:|---:|---:|:---:|:---:|:---:|---|---:|",
         ]
         for idx, c in enumerate(by_combined, 1):
             lines.append(row_str(c, idx))

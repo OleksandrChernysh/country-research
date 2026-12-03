@@ -135,7 +135,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=40.4667&longitude=19.4897&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -143,7 +143,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -162,5 +162,45 @@
     "tax_free_months": 12
   },
   "main_religion": "islam",
-  "main_religion_pct": 74.6
+  "main_religion_pct": 74.6,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 2,
+    "reference_city_match": null,
+    "top_cities": [
+      {
+        "name": "Tirana",
+        "slug": "tirana-albania",
+        "url": "https://nomads.com/tirana",
+        "overall_score": 3.23,
+        "cost_for_nomad_usd_per_month": 2784,
+        "cost_for_expat_usd_per_month": 1876,
+        "rent_1br_center_usd_per_month": 828,
+        "internet_mbps": 11,
+        "safety_score_0_to_5": 3
+      },
+      {
+        "name": "Sarandë",
+        "slug": "sarande-albania",
+        "url": "https://nomads.com/sarande",
+        "overall_score": 2.97,
+        "cost_for_nomad_usd_per_month": 2811,
+        "cost_for_expat_usd_per_month": 2072,
+        "rent_1br_center_usd_per_month": 849,
+        "internet_mbps": 4,
+        "safety_score_0_to_5": 3.9
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Vlore-Albania?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 629.1,
+    "rent_1br_center_eur": 467.69,
+    "rent_1br_outside_eur": 354.96,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

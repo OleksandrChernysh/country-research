@@ -104,7 +104,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=42.0931&longitude=19.1003&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": true,
@@ -112,7 +112,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -131,5 +131,82 @@
     "tax_free_months": 6
   },
   "main_religion": "christianity",
-  "main_religion_pct": 75.4
+  "main_religion_pct": 75.4,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 4,
+    "reference_city_match": {
+      "slug": "bar-montenegro",
+      "name": "Bar",
+      "url": "https://nomads.com/bar",
+      "overall_score": 2.86,
+      "cost_for_nomad_usd_per_month": 3459,
+      "cost_for_expat_usd_per_month": 1766,
+      "cost_for_local_usd_per_month": 892,
+      "cost_for_family_usd_per_month": 3121,
+      "rent_1br_center_usd_per_month": 604,
+      "coworking_usd_per_month": 320,
+      "internet_mbps": 45,
+      "safety_score_0_to_5": 3,
+      "cleanliness_score_0_to_5": 1.72,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": null,
+      "english_speaking_score_0_to_5": 2,
+      "lgbt_friendly_score_0_to_5": 3,
+      "female_friendly_score_0_to_5": 2,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 2,
+      "tax_revenue_percent_of_gdp": 36.8,
+      "population": 17727
+    },
+    "top_cities": [
+      {
+        "name": "Podgorica",
+        "slug": "podgorica-montenegro",
+        "url": "https://nomads.com/podgorica",
+        "overall_score": 3.36,
+        "cost_for_nomad_usd_per_month": 2460,
+        "cost_for_expat_usd_per_month": 1691,
+        "rent_1br_center_usd_per_month": 623,
+        "internet_mbps": 45,
+        "safety_score_0_to_5": 2.96
+      },
+      {
+        "name": "Kotor",
+        "slug": "kotor-montenegro",
+        "url": "https://nomads.com/kotor",
+        "overall_score": 2.97,
+        "cost_for_nomad_usd_per_month": 3558,
+        "cost_for_expat_usd_per_month": 2524,
+        "rent_1br_center_usd_per_month": 654,
+        "internet_mbps": 65,
+        "safety_score_0_to_5": 3.95
+      },
+      {
+        "name": "Bar",
+        "slug": "bar-montenegro",
+        "url": "https://nomads.com/bar",
+        "overall_score": 2.86,
+        "cost_for_nomad_usd_per_month": 3459,
+        "cost_for_expat_usd_per_month": 1766,
+        "rent_1br_center_usd_per_month": 604,
+        "internet_mbps": 45,
+        "safety_score_0_to_5": 3
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Bar-Montenegro?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": null,
+    "rent_1br_center_eur": 553.83,
+    "rent_1br_outside_eur": 389.72,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

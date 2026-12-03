@@ -57,7 +57,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=18.7883&longitude=98.9853&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -65,7 +65,7 @@
     "requirement": "60",
     "requirement_type": "visa_free",
     "visa_free_days": 60,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -73,5 +73,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "blocked",
   "main_religion": "buddhism",
-  "main_religion_pct": 94.4
+  "main_religion_pct": 94.4,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 18,
+    "reference_city_match": {
+      "slug": "chiang-mai-thailand",
+      "name": "Chiang Mai",
+      "url": "https://nomads.com/chiang-mai",
+      "overall_score": 4.49,
+      "cost_for_nomad_usd_per_month": 1644,
+      "cost_for_expat_usd_per_month": 1372,
+      "cost_for_local_usd_per_month": 591,
+      "cost_for_family_usd_per_month": 2068,
+      "rent_1br_center_usd_per_month": 458,
+      "coworking_usd_per_month": 103,
+      "internet_mbps": 25,
+      "safety_score_0_to_5": 4,
+      "cleanliness_score_0_to_5": 2.52,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 2,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.67,
+      "english_speaking_score_0_to_5": 0.7,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.5,
+      "has_remote_work_visa": true,
+      "ac_households_percent": 68,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 17,
+      "population": 626929
+    },
+    "top_cities": [
+      {
+        "name": "Bangkok",
+        "slug": "bangkok-thailand",
+        "url": "https://nomads.com/bangkok",
+        "overall_score": 5,
+        "cost_for_nomad_usd_per_month": 1693,
+        "cost_for_expat_usd_per_month": 1402,
+        "rent_1br_center_usd_per_month": 669,
+        "internet_mbps": 33,
+        "safety_score_0_to_5": 3.25
+      },
+      {
+        "name": "Chiang Mai",
+        "slug": "chiang-mai-thailand",
+        "url": "https://nomads.com/chiang-mai",
+        "overall_score": 4.49,
+        "cost_for_nomad_usd_per_month": 1644,
+        "cost_for_expat_usd_per_month": 1372,
+        "rent_1br_center_usd_per_month": 458,
+        "internet_mbps": 25,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Krabi",
+        "slug": "krabi-thailand",
+        "url": "https://nomads.com/krabi",
+        "overall_score": 3.99,
+        "cost_for_nomad_usd_per_month": 1195,
+        "cost_for_expat_usd_per_month": 788,
+        "rent_1br_center_usd_per_month": 343,
+        "internet_mbps": 128,
+        "safety_score_0_to_5": 3
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Chiang-Mai?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 499.1,
+    "rent_1br_center_eur": 446.7,
+    "rent_1br_outside_eur": 287.26,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

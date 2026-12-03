@@ -114,7 +114,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=45.6427&longitude=25.5887&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "fallback_budget": {
@@ -129,7 +129,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -151,5 +151,82 @@
     "tax_free_months": 6
   },
   "main_religion": "christianity",
-  "main_religion_pct": 98.6
+  "main_religion_pct": 98.6,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 9,
+    "reference_city_match": {
+      "slug": "brasov-romania",
+      "name": "Brasov",
+      "url": "https://nomads.com/brasov",
+      "overall_score": 3.56,
+      "cost_for_nomad_usd_per_month": 3233,
+      "cost_for_expat_usd_per_month": 2555,
+      "cost_for_local_usd_per_month": 1016,
+      "cost_for_family_usd_per_month": 3555,
+      "rent_1br_center_usd_per_month": 668,
+      "coworking_usd_per_month": 71,
+      "internet_mbps": 32,
+      "safety_score_0_to_5": 3.7,
+      "cleanliness_score_0_to_5": 3.65,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 3,
+      "healthcare_score_0_to_5": 2.51,
+      "english_speaking_score_0_to_5": 3.84,
+      "lgbt_friendly_score_0_to_5": 1,
+      "female_friendly_score_0_to_5": 4.43,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 2,
+      "tax_revenue_percent_of_gdp": 27.5,
+      "population": 227002
+    },
+    "top_cities": [
+      {
+        "name": "Timisoara",
+        "slug": "timisoara-romania",
+        "url": "https://nomads.com/timisoara",
+        "overall_score": 3.98,
+        "cost_for_nomad_usd_per_month": 2821,
+        "cost_for_expat_usd_per_month": 1894,
+        "rent_1br_center_usd_per_month": 523,
+        "internet_mbps": 41,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Bucharest",
+        "slug": "bucharest-romania",
+        "url": "https://nomads.com/bucharest",
+        "overall_score": 3.98,
+        "cost_for_nomad_usd_per_month": 3088,
+        "cost_for_expat_usd_per_month": 2091,
+        "rent_1br_center_usd_per_month": 660,
+        "internet_mbps": 66,
+        "safety_score_0_to_5": 3.5
+      },
+      {
+        "name": "Mamaia",
+        "slug": "mamaia-romania",
+        "url": "https://nomads.com/mamaia",
+        "overall_score": 3.58,
+        "cost_for_nomad_usd_per_month": 2016,
+        "cost_for_expat_usd_per_month": 1366,
+        "rent_1br_center_usd_per_month": 147,
+        "internet_mbps": 126,
+        "safety_score_0_to_5": 4
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Brasov?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 635.1,
+    "rent_1br_center_eur": 593.44,
+    "rent_1br_outside_eur": 456.11,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

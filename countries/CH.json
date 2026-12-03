@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=47.3769&longitude=8.5417&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -74,5 +74,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 61.6
+  "main_religion_pct": 61.6,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 8,
+    "reference_city_match": {
+      "slug": "zurich-switzerland",
+      "name": "Zurich",
+      "url": "https://nomads.com/zurich",
+      "overall_score": 3.6,
+      "cost_for_nomad_usd_per_month": 8465,
+      "cost_for_expat_usd_per_month": 5903,
+      "cost_for_local_usd_per_month": 3599,
+      "cost_for_family_usd_per_month": 12596,
+      "rent_1br_center_usd_per_month": 2931,
+      "coworking_usd_per_month": null,
+      "internet_mbps": 31,
+      "safety_score_0_to_5": 4.6,
+      "cleanliness_score_0_to_5": 3.93,
+      "fun_score_0_to_5": 4,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.98,
+      "english_speaking_score_0_to_5": 3.82,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.74,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 10,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 26.8,
+      "population": 687196
+    },
+    "top_cities": [
+      {
+        "name": "Geneva",
+        "slug": "geneva-switzerland",
+        "url": "https://nomads.com/geneva",
+        "overall_score": 3.63,
+        "cost_for_nomad_usd_per_month": 7035,
+        "cost_for_expat_usd_per_month": 5066,
+        "rent_1br_center_usd_per_month": 2757,
+        "internet_mbps": 44,
+        "safety_score_0_to_5": 4.5
+      },
+      {
+        "name": "Zurich",
+        "slug": "zurich-switzerland",
+        "url": "https://nomads.com/zurich",
+        "overall_score": 3.6,
+        "cost_for_nomad_usd_per_month": 8465,
+        "cost_for_expat_usd_per_month": 5903,
+        "rent_1br_center_usd_per_month": 2931,
+        "internet_mbps": 31,
+        "safety_score_0_to_5": 4.6
+      },
+      {
+        "name": "Bern",
+        "slug": "bern-switzerland",
+        "url": "https://nomads.com/bern",
+        "overall_score": 2.97,
+        "cost_for_nomad_usd_per_month": 7918,
+        "cost_for_expat_usd_per_month": 5043,
+        "rent_1br_center_usd_per_month": 1843,
+        "internet_mbps": 53,
+        "safety_score_0_to_5": 4.25
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Zurich?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 1669.7,
+    "rent_1br_center_eur": 2598.76,
+    "rent_1br_outside_eur": 1884.02,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

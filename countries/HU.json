@@ -83,7 +83,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=47.4979&longitude=19.0402&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -91,7 +91,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -111,5 +111,71 @@
     "tax_free_months": 6
   },
   "main_religion": "christianity",
-  "main_religion_pct": 72.4
+  "main_religion_pct": 72.4,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 2,
+    "reference_city_match": {
+      "slug": "budapest-hungary",
+      "name": "Budapest",
+      "url": "https://nomads.com/budapest",
+      "overall_score": 3.64,
+      "cost_for_nomad_usd_per_month": 4715,
+      "cost_for_expat_usd_per_month": 3588,
+      "cost_for_local_usd_per_month": 1125,
+      "cost_for_family_usd_per_month": 3936,
+      "rent_1br_center_usd_per_month": 790,
+      "coworking_usd_per_month": 130,
+      "internet_mbps": 41,
+      "safety_score_0_to_5": 3.33,
+      "cleanliness_score_0_to_5": 2.78,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 4,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.4,
+      "english_speaking_score_0_to_5": 4,
+      "lgbt_friendly_score_0_to_5": 1,
+      "female_friendly_score_0_to_5": 4.37,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 27,
+      "ac_availability_score_1_to_5": 4,
+      "tax_revenue_percent_of_gdp": 34.2,
+      "population": 1611000
+    },
+    "top_cities": [
+      {
+        "name": "Budapest",
+        "slug": "budapest-hungary",
+        "url": "https://nomads.com/budapest",
+        "overall_score": 3.64,
+        "cost_for_nomad_usd_per_month": 4715,
+        "cost_for_expat_usd_per_month": 3588,
+        "rent_1br_center_usd_per_month": 790,
+        "internet_mbps": 41,
+        "safety_score_0_to_5": 3.33
+      },
+      {
+        "name": "Lake Balaton",
+        "slug": "lake-balaton-hungary",
+        "url": "https://nomads.com/lake-balaton",
+        "overall_score": 3.43,
+        "cost_for_nomad_usd_per_month": 2160,
+        "cost_for_expat_usd_per_month": 1373,
+        "rent_1br_center_usd_per_month": 369,
+        "internet_mbps": 62,
+        "safety_score_0_to_5": 3
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Budapest?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 741.3,
+    "rent_1br_center_eur": 730.27,
+    "rent_1br_outside_eur": 574.9,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

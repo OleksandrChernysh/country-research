@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=41.9981&longitude=21.4254&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "fallback_budget": {
@@ -73,7 +73,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -81,5 +81,60 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 64.7
+  "main_religion_pct": 64.7,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 1,
+    "reference_city_match": {
+      "slug": "skopje-north-macedonia",
+      "name": "Skopje",
+      "url": "https://nomads.com/skopje",
+      "overall_score": 3.65,
+      "cost_for_nomad_usd_per_month": 1281,
+      "cost_for_expat_usd_per_month": 810,
+      "cost_for_local_usd_per_month": 344,
+      "cost_for_family_usd_per_month": 1204,
+      "rent_1br_center_usd_per_month": 212,
+      "coworking_usd_per_month": null,
+      "internet_mbps": 18,
+      "safety_score_0_to_5": 2.75,
+      "cleanliness_score_0_to_5": 1.34,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 2,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": null,
+      "english_speaking_score_0_to_5": 3,
+      "lgbt_friendly_score_0_to_5": 2,
+      "female_friendly_score_0_to_5": 2,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 29.5,
+      "population": 353174
+    },
+    "top_cities": [
+      {
+        "name": "Skopje",
+        "slug": "skopje-north-macedonia",
+        "url": "https://nomads.com/skopje",
+        "overall_score": 3.65,
+        "cost_for_nomad_usd_per_month": 1281,
+        "cost_for_expat_usd_per_month": 810,
+        "rent_1br_center_usd_per_month": 212,
+        "internet_mbps": 18,
+        "safety_score_0_to_5": 2.75
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Skopje?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 570.8,
+    "rent_1br_center_eur": 346.88,
+    "rent_1br_outside_eur": 277.35,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

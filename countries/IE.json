@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=53.3498&longitude=-6.2603&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -74,5 +74,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 81.3
+  "main_religion_pct": 81.3,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 3,
+    "reference_city_match": {
+      "slug": "dublin-ireland",
+      "name": "Dublin",
+      "url": "https://nomads.com/dublin",
+      "overall_score": 3.4,
+      "cost_for_nomad_usd_per_month": 6722,
+      "cost_for_expat_usd_per_month": 5441,
+      "cost_for_local_usd_per_month": 2794,
+      "cost_for_family_usd_per_month": 9780,
+      "rent_1br_center_usd_per_month": 2401,
+      "coworking_usd_per_month": 164,
+      "internet_mbps": 65,
+      "safety_score_0_to_5": 3.75,
+      "cleanliness_score_0_to_5": 2.51,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 3.6,
+      "english_speaking_score_0_to_5": 5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.31,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 2,
+      "ac_availability_score_1_to_5": 1,
+      "tax_revenue_percent_of_gdp": 21.9,
+      "population": 1136833
+    },
+    "top_cities": [
+      {
+        "name": "Dublin",
+        "slug": "dublin-ireland",
+        "url": "https://nomads.com/dublin",
+        "overall_score": 3.4,
+        "cost_for_nomad_usd_per_month": 6722,
+        "cost_for_expat_usd_per_month": 5441,
+        "rent_1br_center_usd_per_month": 2401,
+        "internet_mbps": 65,
+        "safety_score_0_to_5": 3.75
+      },
+      {
+        "name": "Galway",
+        "slug": "galway-ireland",
+        "url": "https://nomads.com/galway",
+        "overall_score": 2.99,
+        "cost_for_nomad_usd_per_month": 7414,
+        "cost_for_expat_usd_per_month": 4890,
+        "rent_1br_center_usd_per_month": 2222,
+        "internet_mbps": 43,
+        "safety_score_0_to_5": 3.55
+      },
+      {
+        "name": "Cork",
+        "slug": "cork-ireland",
+        "url": "https://nomads.com/cork",
+        "overall_score": 2.99,
+        "cost_for_nomad_usd_per_month": 7057,
+        "cost_for_expat_usd_per_month": 4659,
+        "rent_1br_center_usd_per_month": 2105,
+        "internet_mbps": 40,
+        "safety_score_0_to_5": 3.4
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Dublin?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 1082.3,
+    "rent_1br_center_eur": 2193.57,
+    "rent_1br_outside_eur": 1949.42,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

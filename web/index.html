@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Country Research — Interactive Map</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <!-- Floating HUD: Top-3 Quick Bar & Controls -->
+  <header class="hud-top">
+    <div class="hud-brand">
+      <span class="hud-title">Relocation Map</span>
+      <span id="country-count" class="hud-badge">32 countries</span>
+    </div>
+    <div id="top3-bar" class="top3-bar"></div>
+    <div class="hud-actions">
+      <button id="only-top3-btn" class="hud-btn" type="button" title="Показати на карті тільки топ-3">
+        Тільки топ-3
+      </button>
+      <button id="fit-all-btn" class="hud-btn active" type="button" title="Показати всі країни">
+        Усі країни
+      </button>
+    </div>
+  </header>
+
+  <!-- Floating Legend -->
+  <aside class="hud-legend">
+    <div class="legend-item">
+      <span class="legend-dot legend-top3"></span>
+      <span>Топ-3 кандидати</span>
+    </div>
+    <div class="legend-item">
+      <span class="legend-dot legend-eligible"></span>
+      <span>Eligible (інші)</span>
+    </div>
+    <div class="legend-item">
+      <span class="legend-dot legend-ineligible"></span>
+      <span>Ineligible</span>
+    </div>
+  </aside>
+
+  <!-- Detail Modal ("віконечко при кліку") -->
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Закрити">&times;</button>
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="/app.js"></script>
+</body>
+</html>

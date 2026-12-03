@@ -118,7 +118,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=41.6168&longitude=41.6367&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -126,7 +126,7 @@
     "requirement": "360",
     "requirement_type": "visa_free",
     "visa_free_days": 360,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -145,5 +145,82 @@
     "tax_free_months": 6
   },
   "main_religion": "christianity",
-  "main_religion_pct": 88.2
+  "main_religion_pct": 88.2,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 4,
+    "reference_city_match": {
+      "slug": "batumi-georgia",
+      "name": "Batumi",
+      "url": "https://nomads.com/batumi",
+      "overall_score": 3.58,
+      "cost_for_nomad_usd_per_month": 2463,
+      "cost_for_expat_usd_per_month": 1564,
+      "cost_for_local_usd_per_month": 813,
+      "cost_for_family_usd_per_month": 2846,
+      "rent_1br_center_usd_per_month": 502,
+      "coworking_usd_per_month": 100,
+      "internet_mbps": 26,
+      "safety_score_0_to_5": 3.83,
+      "cleanliness_score_0_to_5": 2.37,
+      "fun_score_0_to_5": 4,
+      "nightlife_score_0_to_5": 2.5,
+      "walkability_score_0_to_5": 1,
+      "healthcare_score_0_to_5": null,
+      "english_speaking_score_0_to_5": 2.25,
+      "lgbt_friendly_score_0_to_5": 1,
+      "female_friendly_score_0_to_5": 3.55,
+      "has_remote_work_visa": true,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": null,
+      "tax_revenue_percent_of_gdp": 24.6,
+      "population": 162393
+    },
+    "top_cities": [
+      {
+        "name": "Tbilisi",
+        "slug": "tbilisi-georgia",
+        "url": "https://nomads.com/tbilisi",
+        "overall_score": 3.63,
+        "cost_for_nomad_usd_per_month": 2461,
+        "cost_for_expat_usd_per_month": 1745,
+        "rent_1br_center_usd_per_month": 673,
+        "internet_mbps": 16,
+        "safety_score_0_to_5": 3.9
+      },
+      {
+        "name": "Batumi",
+        "slug": "batumi-georgia",
+        "url": "https://nomads.com/batumi",
+        "overall_score": 3.58,
+        "cost_for_nomad_usd_per_month": 2463,
+        "cost_for_expat_usd_per_month": 1564,
+        "rent_1br_center_usd_per_month": 502,
+        "internet_mbps": 26,
+        "safety_score_0_to_5": 3.83
+      },
+      {
+        "name": "Gori",
+        "slug": "gori-georgia",
+        "url": "https://nomads.com/gori",
+        "overall_score": 3.24,
+        "cost_for_nomad_usd_per_month": 2010,
+        "cost_for_expat_usd_per_month": 1341,
+        "rent_1br_center_usd_per_month": 364,
+        "internet_mbps": 22,
+        "safety_score_0_to_5": 3.15
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Batumi?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 554.4,
+    "rent_1br_center_eur": 449.5,
+    "rent_1br_outside_eur": 336.11,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

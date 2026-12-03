@@ -90,7 +90,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=44.7722&longitude=17.191&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "fallback_budget": {
@@ -105,7 +105,7 @@
     "requirement": "30",
     "requirement_type": "visa_free",
     "visa_free_days": 30,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -125,5 +125,22 @@
     "tax_free_months": 6
   },
   "main_religion": "islam",
-  "main_religion_pct": 53.6
+  "main_religion_pct": 53.6,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 0,
+    "reference_city_match": null,
+    "top_cities": []
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Banja-Luka?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 661.9,
+    "rent_1br_center_eur": 392.28,
+    "rent_1br_outside_eur": 264.3,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

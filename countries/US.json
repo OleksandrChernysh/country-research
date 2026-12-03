@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=30.2672&longitude=-97.7431&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "visa required",
     "requirement_type": "visa_required",
     "visa_free_days": 0,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -74,5 +74,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 64.0
+  "main_religion_pct": 64.0,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 350,
+    "reference_city_match": {
+      "slug": "austin-tx-united-states",
+      "name": "Austin",
+      "url": "https://nomads.com/austin",
+      "overall_score": 3.81,
+      "cost_for_nomad_usd_per_month": 5515,
+      "cost_for_expat_usd_per_month": 4167,
+      "cost_for_local_usd_per_month": 2094,
+      "cost_for_family_usd_per_month": 7328,
+      "rent_1br_center_usd_per_month": 1500,
+      "coworking_usd_per_month": 150,
+      "internet_mbps": 107,
+      "safety_score_0_to_5": 3.25,
+      "cleanliness_score_0_to_5": 3.27,
+      "fun_score_0_to_5": 5,
+      "nightlife_score_0_to_5": 4,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.92,
+      "english_speaking_score_0_to_5": 5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.1,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 90,
+      "ac_availability_score_1_to_5": null,
+      "tax_revenue_percent_of_gdp": 24.8,
+      "population": 1499213
+    },
+    "top_cities": [
+      {
+        "name": "New York City",
+        "slug": "new-york-city-ny-united-states",
+        "url": "https://nomads.com/new-york-city",
+        "overall_score": 4.03,
+        "cost_for_nomad_usd_per_month": 8766,
+        "cost_for_expat_usd_per_month": 7277,
+        "rent_1br_center_usd_per_month": 4447,
+        "internet_mbps": 24,
+        "safety_score_0_to_5": 3
+      },
+      {
+        "name": "Dallas",
+        "slug": "dallas-tx-united-states",
+        "url": "https://nomads.com/dallas",
+        "overall_score": 4.02,
+        "cost_for_nomad_usd_per_month": 5112,
+        "cost_for_expat_usd_per_month": 3675,
+        "rent_1br_center_usd_per_month": 858,
+        "internet_mbps": 79,
+        "safety_score_0_to_5": 3.2
+      },
+      {
+        "name": "Honolulu",
+        "slug": "honolulu-hawaii-united-states",
+        "url": "https://nomads.com/honolulu",
+        "overall_score": 3.84,
+        "cost_for_nomad_usd_per_month": 6060,
+        "cost_for_expat_usd_per_month": 4892,
+        "rent_1br_center_usd_per_month": 1700,
+        "internet_mbps": 29,
+        "safety_score_0_to_5": 3.25
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Austin?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 1089.3,
+    "rent_1br_center_eur": 2008.9,
+    "rent_1br_outside_eur": 1123.76,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

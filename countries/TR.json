@@ -75,7 +75,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=36.8969&longitude=30.7133&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -83,7 +83,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -91,5 +91,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "islam",
-  "main_religion_pct": 97.1
+  "main_religion_pct": 97.1,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 10,
+    "reference_city_match": {
+      "slug": "antalya-turkey",
+      "name": "Antalya",
+      "url": "https://nomads.com/antalya",
+      "overall_score": 3.57,
+      "cost_for_nomad_usd_per_month": 3095,
+      "cost_for_expat_usd_per_month": 1928,
+      "cost_for_local_usd_per_month": 964,
+      "cost_for_family_usd_per_month": 3375,
+      "rent_1br_center_usd_per_month": 595,
+      "coworking_usd_per_month": 241,
+      "internet_mbps": 12,
+      "safety_score_0_to_5": 3.9,
+      "cleanliness_score_0_to_5": 3.08,
+      "fun_score_0_to_5": 5,
+      "nightlife_score_0_to_5": 4,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 3.11,
+      "english_speaking_score_0_to_5": 1.55,
+      "lgbt_friendly_score_0_to_5": 2,
+      "female_friendly_score_0_to_5": 3.8,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 23.2,
+      "population": 1272287
+    },
+    "top_cities": [
+      {
+        "name": "Istanbul",
+        "slug": "istanbul-turkey",
+        "url": "https://nomads.com/istanbul",
+        "overall_score": 3.59,
+        "cost_for_nomad_usd_per_month": 3503,
+        "cost_for_expat_usd_per_month": 2494,
+        "rent_1br_center_usd_per_month": 959,
+        "internet_mbps": 12,
+        "safety_score_0_to_5": 3
+      },
+      {
+        "name": "Antalya",
+        "slug": "antalya-turkey",
+        "url": "https://nomads.com/antalya",
+        "overall_score": 3.57,
+        "cost_for_nomad_usd_per_month": 3095,
+        "cost_for_expat_usd_per_month": 1928,
+        "rent_1br_center_usd_per_month": 595,
+        "internet_mbps": 12,
+        "safety_score_0_to_5": 3.9
+      },
+      {
+        "name": "Alanya",
+        "slug": "alanya-turkey",
+        "url": "https://nomads.com/alanya",
+        "overall_score": 3.1,
+        "cost_for_nomad_usd_per_month": 2365,
+        "cost_for_expat_usd_per_month": 1729,
+        "rent_1br_center_usd_per_month": 548,
+        "internet_mbps": 16,
+        "safety_score_0_to_5": 3.8
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Antalya?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 622.3,
+    "rent_1br_center_eur": 561.84,
+    "rent_1br_outside_eur": 443.57,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

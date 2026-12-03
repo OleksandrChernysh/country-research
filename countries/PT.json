@@ -78,7 +78,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=41.1579&longitude=-8.6291&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -86,7 +86,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -94,5 +94,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 85.1
+  "main_religion_pct": 85.1,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 16,
+    "reference_city_match": {
+      "slug": "porto-portugal",
+      "name": "Porto",
+      "url": "https://nomads.com/porto",
+      "overall_score": 3.75,
+      "cost_for_nomad_usd_per_month": 3470,
+      "cost_for_expat_usd_per_month": 2654,
+      "cost_for_local_usd_per_month": 1481,
+      "cost_for_family_usd_per_month": 5182,
+      "rent_1br_center_usd_per_month": 1258,
+      "coworking_usd_per_month": 109,
+      "internet_mbps": 82,
+      "safety_score_0_to_5": 3.05,
+      "cleanliness_score_0_to_5": 3.74,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.9,
+      "english_speaking_score_0_to_5": 4.37,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.3,
+      "has_remote_work_visa": true,
+      "ac_households_percent": 22,
+      "ac_availability_score_1_to_5": 5,
+      "tax_revenue_percent_of_gdp": 35.8,
+      "population": 990521
+    },
+    "top_cities": [
+      {
+        "name": "Ericeira",
+        "slug": "ericeira-portugal",
+        "url": "https://nomads.com/ericeira",
+        "overall_score": 4.33,
+        "cost_for_nomad_usd_per_month": 3798,
+        "cost_for_expat_usd_per_month": 2621,
+        "rent_1br_center_usd_per_month": 999,
+        "internet_mbps": 87,
+        "safety_score_0_to_5": 5
+      },
+      {
+        "name": "Azores",
+        "slug": "azores-portugal",
+        "url": "https://nomads.com/azores",
+        "overall_score": 4.14,
+        "cost_for_nomad_usd_per_month": 2438,
+        "cost_for_expat_usd_per_month": 1723,
+        "rent_1br_center_usd_per_month": 545,
+        "internet_mbps": 36,
+        "safety_score_0_to_5": 5
+      },
+      {
+        "name": "Portimão",
+        "slug": "portimao-portugal",
+        "url": "https://nomads.com/portimao",
+        "overall_score": 4.1,
+        "cost_for_nomad_usd_per_month": 2632,
+        "cost_for_expat_usd_per_month": 1863,
+        "rent_1br_center_usd_per_month": 654,
+        "internet_mbps": 32,
+        "safety_score_0_to_5": 4
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Porto?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 720.6,
+    "rent_1br_center_eur": 1171.43,
+    "rent_1br_outside_eur": 868.12,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

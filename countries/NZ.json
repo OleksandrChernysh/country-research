@@ -68,7 +68,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=-36.8485&longitude=174.7633&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -76,7 +76,7 @@
     "requirement": "visa required",
     "requirement_type": "visa_required",
     "visa_free_days": 0,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -84,5 +84,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "unaffiliated",
-  "main_religion_pct": 51.3
+  "main_religion_pct": 51.3,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 6,
+    "reference_city_match": {
+      "slug": "auckland-new-zealand",
+      "name": "Auckland",
+      "url": "https://nomads.com/auckland",
+      "overall_score": 4.08,
+      "cost_for_nomad_usd_per_month": 4236,
+      "cost_for_expat_usd_per_month": 3137,
+      "cost_for_local_usd_per_month": 1621,
+      "cost_for_family_usd_per_month": 5672,
+      "rent_1br_center_usd_per_month": 1276,
+      "coworking_usd_per_month": null,
+      "internet_mbps": 29,
+      "safety_score_0_to_5": 4.25,
+      "cleanliness_score_0_to_5": 3.54,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.93,
+      "english_speaking_score_0_to_5": 5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 3.65,
+      "has_remote_work_visa": true,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 34.7,
+      "population": 1119292
+    },
+    "top_cities": [
+      {
+        "name": "Auckland",
+        "slug": "auckland-new-zealand",
+        "url": "https://nomads.com/auckland",
+        "overall_score": 4.08,
+        "cost_for_nomad_usd_per_month": 4236,
+        "cost_for_expat_usd_per_month": 3137,
+        "rent_1br_center_usd_per_month": 1276,
+        "internet_mbps": 29,
+        "safety_score_0_to_5": 4.25
+      },
+      {
+        "name": "Christchurch",
+        "slug": "christchurch-new-zealand",
+        "url": "https://nomads.com/christchurch",
+        "overall_score": 3.39,
+        "cost_for_nomad_usd_per_month": 4082,
+        "cost_for_expat_usd_per_month": 2972,
+        "rent_1br_center_usd_per_month": 1175,
+        "internet_mbps": 31,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Wellington",
+        "slug": "wellington-new-zealand",
+        "url": "https://nomads.com/wellington",
+        "overall_score": 3.23,
+        "cost_for_nomad_usd_per_month": 3938,
+        "cost_for_expat_usd_per_month": 2842,
+        "rent_1br_center_usd_per_month": 1182,
+        "internet_mbps": 30,
+        "safety_score_0_to_5": 3.6
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Auckland?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 926.6,
+    "rent_1br_center_eur": 1125.19,
+    "rent_1br_outside_eur": 1067.05,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

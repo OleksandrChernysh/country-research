@@ -74,7 +74,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=46.0569&longitude=14.5058&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -82,7 +82,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -90,5 +90,60 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "carrier",
   "main_religion": "christianity",
-  "main_religion_pct": 65.7
+  "main_religion_pct": 65.7,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 1,
+    "reference_city_match": {
+      "slug": "ljubljana-slovenia",
+      "name": "Ljubljana",
+      "url": "https://nomads.com/ljubljana",
+      "overall_score": 3.84,
+      "cost_for_nomad_usd_per_month": 4360,
+      "cost_for_expat_usd_per_month": 3420,
+      "cost_for_local_usd_per_month": 1393,
+      "cost_for_family_usd_per_month": 4874,
+      "rent_1br_center_usd_per_month": 1070,
+      "coworking_usd_per_month": 104,
+      "internet_mbps": 97,
+      "safety_score_0_to_5": 3.85,
+      "cleanliness_score_0_to_5": 4.5,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 4,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.9,
+      "english_speaking_score_0_to_5": 5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.5,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 12,
+      "ac_availability_score_1_to_5": 5,
+      "tax_revenue_percent_of_gdp": 36.4,
+      "population": 246448
+    },
+    "top_cities": [
+      {
+        "name": "Ljubljana",
+        "slug": "ljubljana-slovenia",
+        "url": "https://nomads.com/ljubljana",
+        "overall_score": 3.84,
+        "cost_for_nomad_usd_per_month": 4360,
+        "cost_for_expat_usd_per_month": 3420,
+        "rent_1br_center_usd_per_month": 1070,
+        "internet_mbps": 97,
+        "safety_score_0_to_5": 3.85
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Ljubljana?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 869.1,
+    "rent_1br_center_eur": 1023.85,
+    "rent_1br_outside_eur": 818.07,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

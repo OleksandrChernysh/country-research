@@ -77,7 +77,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=49.1951&longitude=16.6068&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": true,
@@ -85,7 +85,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -93,5 +93,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "carrier",
   "main_religion": "unaffiliated",
-  "main_religion_pct": 72.8
+  "main_religion_pct": 72.8,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 3,
+    "reference_city_match": {
+      "slug": "brno-czechia",
+      "name": "Brno",
+      "url": "https://nomads.com/brno",
+      "overall_score": 3.38,
+      "cost_for_nomad_usd_per_month": 3289,
+      "cost_for_expat_usd_per_month": 2231,
+      "cost_for_local_usd_per_month": 1194,
+      "cost_for_family_usd_per_month": 4179,
+      "rent_1br_center_usd_per_month": 940,
+      "coworking_usd_per_month": null,
+      "internet_mbps": 14,
+      "safety_score_0_to_5": 4,
+      "cleanliness_score_0_to_5": 3.36,
+      "fun_score_0_to_5": 2,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.89,
+      "english_speaking_score_0_to_5": 3.67,
+      "lgbt_friendly_score_0_to_5": 3,
+      "female_friendly_score_0_to_5": 4.3,
+      "has_remote_work_visa": true,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 33.7,
+      "population": 310756
+    },
+    "top_cities": [
+      {
+        "name": "Prague",
+        "slug": "prague-czechia",
+        "url": "https://nomads.com/prague",
+        "overall_score": 3.69,
+        "cost_for_nomad_usd_per_month": 4406,
+        "cost_for_expat_usd_per_month": 3524,
+        "rent_1br_center_usd_per_month": 1087,
+        "internet_mbps": 66,
+        "safety_score_0_to_5": 3.73
+      },
+      {
+        "name": "Brno",
+        "slug": "brno-czechia",
+        "url": "https://nomads.com/brno",
+        "overall_score": 3.38,
+        "cost_for_nomad_usd_per_month": 3289,
+        "cost_for_expat_usd_per_month": 2231,
+        "rent_1br_center_usd_per_month": 940,
+        "internet_mbps": 14,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Šumperk",
+        "slug": "sumperk-czechia",
+        "url": "https://nomads.com/sumperk",
+        "overall_score": 3.16,
+        "cost_for_nomad_usd_per_month": 3698,
+        "cost_for_expat_usd_per_month": 2235,
+        "rent_1br_center_usd_per_month": 357,
+        "internet_mbps": 62,
+        "safety_score_0_to_5": 5
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Brno?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 776.7,
+    "rent_1br_center_eur": 878.89,
+    "rent_1br_outside_eur": 723.53,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

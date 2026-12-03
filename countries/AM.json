@@ -75,7 +75,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=40.1792&longitude=44.4991&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -83,7 +83,7 @@
     "requirement": "visa free",
     "requirement_type": "unknown",
     "visa_free_days": null,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -91,5 +91,60 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 97.2
+  "main_religion_pct": 97.2,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 1,
+    "reference_city_match": {
+      "slug": "yerevan-armenia",
+      "name": "Yerevan",
+      "url": "https://nomads.com/yerevan",
+      "overall_score": 3.42,
+      "cost_for_nomad_usd_per_month": 3262,
+      "cost_for_expat_usd_per_month": 2367,
+      "cost_for_local_usd_per_month": 1201,
+      "cost_for_family_usd_per_month": 4202,
+      "rent_1br_center_usd_per_month": 908,
+      "coworking_usd_per_month": null,
+      "internet_mbps": 11,
+      "safety_score_0_to_5": 3.78,
+      "cleanliness_score_0_to_5": 2.03,
+      "fun_score_0_to_5": 4,
+      "nightlife_score_0_to_5": 3,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 2.12,
+      "english_speaking_score_0_to_5": 2.08,
+      "lgbt_friendly_score_0_to_5": 2,
+      "female_friendly_score_0_to_5": 4.5,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 23,
+      "population": 1086455
+    },
+    "top_cities": [
+      {
+        "name": "Yerevan",
+        "slug": "yerevan-armenia",
+        "url": "https://nomads.com/yerevan",
+        "overall_score": 3.42,
+        "cost_for_nomad_usd_per_month": 3262,
+        "cost_for_expat_usd_per_month": 2367,
+        "rent_1br_center_usd_per_month": 908,
+        "internet_mbps": 11,
+        "safety_score_0_to_5": 3.78
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Yerevan?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 732.3,
+    "rent_1br_center_eur": 1012.88,
+    "rent_1br_outside_eur": 754.53,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

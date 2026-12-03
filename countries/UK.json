@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=51.5074&longitude=-0.1278&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "visa required",
     "requirement_type": "visa_required",
     "visa_free_days": 0,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -75,5 +75,82 @@
   "medicine_delivery_tier": "standard",
   "iso_alpha2": "GB",
   "main_religion": "christianity",
-  "main_religion_pct": 49.4
+  "main_religion_pct": 49.4,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 33,
+    "reference_city_match": {
+      "slug": "london-united-kingdom",
+      "name": "London",
+      "url": "https://nomads.com/london",
+      "overall_score": 3.91,
+      "cost_for_nomad_usd_per_month": 8383,
+      "cost_for_expat_usd_per_month": 7053,
+      "cost_for_local_usd_per_month": 3248,
+      "cost_for_family_usd_per_month": 11368,
+      "rent_1br_center_usd_per_month": 2802,
+      "coworking_usd_per_month": 261,
+      "internet_mbps": 22,
+      "safety_score_0_to_5": 3,
+      "cleanliness_score_0_to_5": 2.72,
+      "fun_score_0_to_5": 5,
+      "nightlife_score_0_to_5": 5,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.97,
+      "english_speaking_score_0_to_5": 5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 3,
+      "ac_availability_score_1_to_5": 4,
+      "tax_revenue_percent_of_gdp": 34.9,
+      "population": 10373918
+    },
+    "top_cities": [
+      {
+        "name": "London",
+        "slug": "london-united-kingdom",
+        "url": "https://nomads.com/london",
+        "overall_score": 3.91,
+        "cost_for_nomad_usd_per_month": 8383,
+        "cost_for_expat_usd_per_month": 7053,
+        "rent_1br_center_usd_per_month": 2802,
+        "internet_mbps": 22,
+        "safety_score_0_to_5": 3
+      },
+      {
+        "name": "Edinburgh",
+        "slug": "edinburgh-united-kingdom",
+        "url": "https://nomads.com/edinburgh",
+        "overall_score": 3.68,
+        "cost_for_nomad_usd_per_month": 7348,
+        "cost_for_expat_usd_per_month": 5758,
+        "rent_1br_center_usd_per_month": 1582,
+        "internet_mbps": 37,
+        "safety_score_0_to_5": 3.75
+      },
+      {
+        "name": "Manchester",
+        "slug": "manchester-united-kingdom",
+        "url": "https://nomads.com/manchester",
+        "overall_score": 3.41,
+        "cost_for_nomad_usd_per_month": 5449,
+        "cost_for_expat_usd_per_month": 4014,
+        "rent_1br_center_usd_per_month": 1786,
+        "internet_mbps": 26,
+        "safety_score_0_to_5": 3
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/London?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 1319.1,
+    "rent_1br_center_eur": 2627.36,
+    "rent_1br_outside_eur": 2037.31,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

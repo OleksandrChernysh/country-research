@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=52.52&longitude=13.405&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -74,5 +74,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "carrier",
   "main_religion": "christianity",
-  "main_religion_pct": 56.2
+  "main_religion_pct": 56.2,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 24,
+    "reference_city_match": {
+      "slug": "berlin-germany",
+      "name": "Berlin",
+      "url": "https://nomads.com/berlin",
+      "overall_score": 3.86,
+      "cost_for_nomad_usd_per_month": 4849,
+      "cost_for_expat_usd_per_month": 3480,
+      "cost_for_local_usd_per_month": 1848,
+      "cost_for_family_usd_per_month": 6466,
+      "rent_1br_center_usd_per_month": 1440,
+      "coworking_usd_per_month": 175,
+      "internet_mbps": 31,
+      "safety_score_0_to_5": 4,
+      "cleanliness_score_0_to_5": 2.88,
+      "fun_score_0_to_5": 5,
+      "nightlife_score_0_to_5": 5,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.96,
+      "english_speaking_score_0_to_5": 4.34,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4,
+      "has_remote_work_visa": true,
+      "ac_households_percent": 3,
+      "ac_availability_score_1_to_5": 2,
+      "tax_revenue_percent_of_gdp": 37.5,
+      "population": 3558854
+    },
+    "top_cities": [
+      {
+        "name": "Munich",
+        "slug": "munich-germany",
+        "url": "https://nomads.com/munich",
+        "overall_score": 3.89,
+        "cost_for_nomad_usd_per_month": 5383,
+        "cost_for_expat_usd_per_month": 4152,
+        "rent_1br_center_usd_per_month": 1636,
+        "internet_mbps": 28,
+        "safety_score_0_to_5": 4.5
+      },
+      {
+        "name": "Berlin",
+        "slug": "berlin-germany",
+        "url": "https://nomads.com/berlin",
+        "overall_score": 3.86,
+        "cost_for_nomad_usd_per_month": 4849,
+        "cost_for_expat_usd_per_month": 3480,
+        "rent_1br_center_usd_per_month": 1440,
+        "internet_mbps": 31,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Hamburg",
+        "slug": "hamburg-germany",
+        "url": "https://nomads.com/hamburg",
+        "overall_score": 3.69,
+        "cost_for_nomad_usd_per_month": 4882,
+        "cost_for_expat_usd_per_month": 3222,
+        "rent_1br_center_usd_per_month": 1249,
+        "internet_mbps": 26,
+        "safety_score_0_to_5": 4
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Berlin?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 1046.9,
+    "rent_1br_center_eur": 1312.69,
+    "rent_1br_outside_eur": 982.23,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

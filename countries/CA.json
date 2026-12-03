@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=43.6532&longitude=-79.3832&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "visa required",
     "requirement_type": "visa_required",
     "visa_free_days": 0,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": false,
@@ -74,5 +74,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 53.3
+  "main_religion_pct": 53.3,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 33,
+    "reference_city_match": {
+      "slug": "toronto-canada",
+      "name": "Toronto",
+      "url": "https://nomads.com/toronto",
+      "overall_score": 3.61,
+      "cost_for_nomad_usd_per_month": 4589,
+      "cost_for_expat_usd_per_month": 3418,
+      "cost_for_local_usd_per_month": 1936,
+      "cost_for_family_usd_per_month": 6777,
+      "rent_1br_center_usd_per_month": 1572,
+      "coworking_usd_per_month": 209,
+      "internet_mbps": 36,
+      "safety_score_0_to_5": 3,
+      "cleanliness_score_0_to_5": 3.33,
+      "fun_score_0_to_5": 3,
+      "nightlife_score_0_to_5": 5,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.97,
+      "english_speaking_score_0_to_5": 5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.05,
+      "has_remote_work_visa": true,
+      "ac_households_percent": 82,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 34.8,
+      "population": 5469360
+    },
+    "top_cities": [
+      {
+        "name": "Montreal",
+        "slug": "montreal-canada",
+        "url": "https://nomads.com/montreal",
+        "overall_score": 3.75,
+        "cost_for_nomad_usd_per_month": 4227,
+        "cost_for_expat_usd_per_month": 2980,
+        "rent_1br_center_usd_per_month": 1243,
+        "internet_mbps": 35,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Vancouver",
+        "slug": "vancouver-canada",
+        "url": "https://nomads.com/vancouver",
+        "overall_score": 3.65,
+        "cost_for_nomad_usd_per_month": 5531,
+        "cost_for_expat_usd_per_month": 3826,
+        "rent_1br_center_usd_per_month": 1737,
+        "internet_mbps": 24,
+        "safety_score_0_to_5": 4
+      },
+      {
+        "name": "Toronto",
+        "slug": "toronto-canada",
+        "url": "https://nomads.com/toronto",
+        "overall_score": 3.61,
+        "cost_for_nomad_usd_per_month": 4589,
+        "cost_for_expat_usd_per_month": 3418,
+        "rent_1br_center_usd_per_month": 1572,
+        "internet_mbps": 36,
+        "safety_score_0_to_5": 3
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Toronto?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 922.5,
+    "rent_1br_center_eur": 1451.68,
+    "rent_1br_outside_eur": 1286.46,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }

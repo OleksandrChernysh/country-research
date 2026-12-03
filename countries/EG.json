@@ -1,0 +1,190 @@
+{
+  "code": "EG",
+  "name": "Egypt",
+  "low_budget_country": true,
+  "spiritual_teacher": "Desert Fathers & Saint Catherine's Monastery (Sinai) / Sufism (birthplace of Christian monasticism in the Egyptian desert, St. Anthony, Hesychasm, and Mount Sinai)",
+  "work_strategy": "Remote (No dedicated digital nomad visa; entry via 15-day free Sinai-only stamp at Sharm El Sheikh or 30-day $25–$30 tourist visa on arrival/e-visa, extendable 1–3 months in Sharm El Sheikh)",
+  "it_market": "Weak local market for expats (Cairo has local tech; Dahab is primarily a remote-worker/freelancer hub)",
+  "ua_fop_and_local_taxes": "First 183 days €0 (non-resident, taxed only on Egyptian-source income); after 183 days in 12 months, progressive PIT 0–27.5% (~20–22.5% bracket at €1,000/mo) applies if deemed tax resident; UA FOP Single Tax not credited.",
+  "climate": "Hot desert / Red Sea coastal (Dahab: warm winter, very hot summer, 0 heating months)",
+  "nature": "Red Sea coral reefs, Blue Hole, diving/freediving/kitesurfing, Sinai desert & Mount Sinai / St. Catherine",
+  "english_level": "Good in Dahab (diving, tourism, and expat hub; Arabic in mainland and government offices)",
+  "housing_rent": "Cheapest (~€120–275/mo long-term studio/1-bed in Assalah/Masbat; €400–700/mo 1–2 bed renovated; winter peak higher, summer lower)",
+  "citizenship": "10 years continuous residence (rarely granted; investment citizenship from $300k+)",
+  "mortgage_expats": "Unavailable for non-residents",
+  "rent_to_buy": "Rare (developer installment plans exist in some resorts)",
+  "housing_portals": {
+    "items": [
+      "[DahabRE.com](https://dahabre.com/) — Dahab-focused real estate and rental listings platform.",
+      "[Telegram: @Dahab_Home](https://t.me/Dahab_Home) — Telegram channel/group for Dahab housing and rentals.",
+      "Local Telegram & Facebook groups (*Dahab Long Stay*, *Dahab Apartments*, *Dahab Rent*) — primary channel for long-term owner/realtor leases.",
+      "[Propertyfinder.eg](https://www.propertyfinder.eg/) — major Egyptian real estate portal.",
+      "[Dubizzle Egypt (OLX)](https://www.dubizzle.com.eg/) — local classifieds for apartments and rooms."
+    ]
+  },
+  "protection_and_aid_2026": {
+    "entry_documents": "International passport. At Sharm El Sheikh airport: free 15-day 'Sinai Only' stamp (South Sinai coast only: Sharm, Dahab, Nuweiba, Taba, St. Catherine; non-extendable) OR $25–$30 tourist Visa on Arrival / e-visa (visa2egypt.gov.eg) for 30 days across all Egypt.",
+    "protection_status": "NO EU temporary protection. Long-term stay relies on 30-day tourist visa extensions (1–3 months at Passport & Immigration Office in Nabq, Sharm El Sheikh), visa runs (e.g., Jordan/Nuweiba or Israel/Taba when borders allow), departure overstay fines, or property residency ($100k+).",
+    "military_liable_rule_2026": "Non-EU country. EU directives restricting protection for conscription-liable persons do not apply.",
+    "social_benefits": "None for foreigners.",
+    "housing_aid": "None; self-paid rent.",
+    "healthcare": "Paid private clinics in Dahab or international hospitals in Sharm El Sheikh (~1 hr away); private insurance recommended.",
+    "work_rights": "Tourist visa/extensions do NOT grant local Egyptian work rights; remote work for foreign clients is tolerated in practice.",
+    "ukrainian_community_dahab": "Large, established Ukrainian and Russian-speaking expat/nomad community in Dahab (Telegram chats e.g. 'Українці в Дахабі', coworkings, diving/freediving, yoga, winterers). Best long-term rent prices found in person after staying a few days in a hostel/hotel.",
+    "internet_and_nuances": "Home Wi-Fi/ADSL in Dahab can be slow or unstable with data caps; remote workers often rely on 4G/5G mobile hotspots (Vodafone, Orange, Etisalat, WE) and test speed before signing a lease. Winter (Nov–Apr) is high season with higher rents; summer is much cheaper but very hot."
+  },
+  "fallback_budget": {
+    "city": "Dahab",
+    "rent_eur": "~200",
+    "living_eur": "~300",
+    "min_total_eur": "~500",
+    "visa_effort": "30-day tourist visa ($25–30) + extensions in Sharm El Sheikh (Nabq) / visa runs",
+    "medicine_logistics": "Intl mail/courier import of meds blocked/held by customs; controlled drugs (opioids/stimulants) strictly banned. Local pharmacies in Dahab sell many generics OTC with WhatsApp delivery."
+  },
+  "tax_calc_model": {
+    "label": "Egypt (Dahab)",
+    "rent_eur": 200,
+    "living_other_eur": 300,
+    "pit_rate": 0.225,
+    "tax_free_months": 6
+  },
+  "weather": {
+    "reference_city": "Dahab",
+    "coordinates": {
+      "lat": 28.5091,
+      "lon": 34.5136
+    },
+    "annual_mean_c": 23.1,
+    "winter_djf_c": {
+      "mean": 14.6,
+      "min": 2.6,
+      "max": 30.9
+    },
+    "spring_mam_c": {
+      "mean": 22.6,
+      "min": 7.5,
+      "max": 38.4
+    },
+    "summer_jja_c": {
+      "mean": 30.6,
+      "min": 17.8,
+      "max": 43.9
+    },
+    "autumn_son_c": {
+      "mean": 24.6,
+      "min": 12.1,
+      "max": 39.1
+    },
+    "humidity_annual_pct": 38.3,
+    "heating_months_below_15c": 1,
+    "monthly_mean_c": {
+      "jan": 13.4,
+      "feb": 15.2,
+      "mar": 18.5,
+      "apr": 22.4,
+      "may": 26.8,
+      "jun": 29.5,
+      "jul": 31.2,
+      "aug": 31.2,
+      "sep": 28.9,
+      "oct": 25.3,
+      "nov": 19.6,
+      "dec": 15.1
+    },
+    "api_sources": {
+      "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=28.5091&longitude=34.5136&format=JSON",
+      "fetched_at": "2026-11-23"
+    }
+  },
+  "requires_military_deregistration": false,
+  "visa_ua": {
+    "requirement": "visa on arrival",
+    "requirement_type": "visa_on_arrival",
+    "visa_free_days": null,
+    "fetched_at": "2026-11-23",
+    "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
+  },
+  "is_eu": false,
+  "has_temporary_protection": false,
+  "has_low_threshold_nomad_visa": false,
+  "medicine_delivery_tier": "blocked",
+  "main_religion": "islam",
+  "main_religion_pct": 95.2,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 7,
+    "reference_city_match": {
+      "slug": "dahab-egypt",
+      "name": "Dahab",
+      "url": "https://nomads.com/dahab",
+      "overall_score": 3.11,
+      "cost_for_nomad_usd_per_month": 1188,
+      "cost_for_expat_usd_per_month": 780,
+      "cost_for_local_usd_per_month": 339,
+      "cost_for_family_usd_per_month": 1186,
+      "rent_1br_center_usd_per_month": 184,
+      "coworking_usd_per_month": null,
+      "internet_mbps": 23,
+      "safety_score_0_to_5": 1,
+      "cleanliness_score_0_to_5": 2.14,
+      "fun_score_0_to_5": 1,
+      "nightlife_score_0_to_5": 1,
+      "walkability_score_0_to_5": 3,
+      "healthcare_score_0_to_5": null,
+      "english_speaking_score_0_to_5": 1.03,
+      "lgbt_friendly_score_0_to_5": 1,
+      "female_friendly_score_0_to_5": 4.05,
+      "has_remote_work_visa": false,
+      "ac_households_percent": null,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 15.8,
+      "population": 8000
+    },
+    "top_cities": [
+      {
+        "name": "El Gouna",
+        "slug": "el-gouna-egypt",
+        "url": "https://nomads.com/el-gouna",
+        "overall_score": 3.53,
+        "cost_for_nomad_usd_per_month": 2902,
+        "cost_for_expat_usd_per_month": 2019,
+        "rent_1br_center_usd_per_month": 282,
+        "internet_mbps": 8,
+        "safety_score_0_to_5": 5
+      },
+      {
+        "name": "Cairo",
+        "slug": "cairo-egypt",
+        "url": "https://nomads.com/cairo",
+        "overall_score": 3.26,
+        "cost_for_nomad_usd_per_month": 1025,
+        "cost_for_expat_usd_per_month": 591,
+        "rent_1br_center_usd_per_month": 209,
+        "internet_mbps": 6,
+        "safety_score_0_to_5": 2.46
+      },
+      {
+        "name": "Alexandria",
+        "slug": "alexandria-egypt",
+        "url": "https://nomads.com/alexandria",
+        "overall_score": 3.17,
+        "cost_for_nomad_usd_per_month": 1246,
+        "cost_for_expat_usd_per_month": 850,
+        "rent_1br_center_usd_per_month": 132,
+        "internet_mbps": 5,
+        "safety_score_0_to_5": 2.25
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Dahab-Egypt?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": null,
+    "rent_1br_center_eur": 169.07,
+    "rent_1br_outside_eur": 114.12,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
+}

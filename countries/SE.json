@@ -58,7 +58,7 @@
     },
     "api_sources": {
       "nasa_power_climatology": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M&community=RE&latitude=59.3293&longitude=18.0686&format=JSON",
-      "fetched_at": "2026-11-22"
+      "fetched_at": "2026-11-23"
     }
   },
   "requires_military_deregistration": false,
@@ -66,7 +66,7 @@
     "requirement": "90",
     "requirement_type": "visa_free",
     "visa_free_days": 90,
-    "fetched_at": "2026-11-22",
+    "fetched_at": "2026-11-23",
     "source": "https://raw.githubusercontent.com/ilyankou/passport-index-dataset/master/passport-index-tidy-iso2.csv"
   },
   "is_eu": true,
@@ -74,5 +74,82 @@
   "has_low_threshold_nomad_visa": false,
   "medicine_delivery_tier": "standard",
   "main_religion": "christianity",
-  "main_religion_pct": 60.8
+  "main_religion_pct": 60.8,
+  "nomads_com": {
+    "source": "https://nomads.com/mcp",
+    "fetched_at": "2026-11-24",
+    "total_cities": 3,
+    "reference_city_match": {
+      "slug": "stockholm-sweden",
+      "name": "Stockholm",
+      "url": "https://nomads.com/stockholm",
+      "overall_score": 3.64,
+      "cost_for_nomad_usd_per_month": 5538,
+      "cost_for_expat_usd_per_month": 4083,
+      "cost_for_local_usd_per_month": 2130,
+      "cost_for_family_usd_per_month": 7455,
+      "rent_1br_center_usd_per_month": 1630,
+      "coworking_usd_per_month": 438,
+      "internet_mbps": 31,
+      "safety_score_0_to_5": 4.1,
+      "cleanliness_score_0_to_5": 3.86,
+      "fun_score_0_to_5": 4,
+      "nightlife_score_0_to_5": 4,
+      "walkability_score_0_to_5": 5,
+      "healthcare_score_0_to_5": 4.78,
+      "english_speaking_score_0_to_5": 4.5,
+      "lgbt_friendly_score_0_to_5": 5,
+      "female_friendly_score_0_to_5": 4.68,
+      "has_remote_work_visa": false,
+      "ac_households_percent": 2,
+      "ac_availability_score_1_to_5": 3,
+      "tax_revenue_percent_of_gdp": 41.4,
+      "population": 1494058
+    },
+    "top_cities": [
+      {
+        "name": "Stockholm",
+        "slug": "stockholm-sweden",
+        "url": "https://nomads.com/stockholm",
+        "overall_score": 3.64,
+        "cost_for_nomad_usd_per_month": 5538,
+        "cost_for_expat_usd_per_month": 4083,
+        "rent_1br_center_usd_per_month": 1630,
+        "internet_mbps": 31,
+        "safety_score_0_to_5": 4.1
+      },
+      {
+        "name": "Gothenburg",
+        "slug": "gothenburg-sweden",
+        "url": "https://nomads.com/gothenburg",
+        "overall_score": 3.14,
+        "cost_for_nomad_usd_per_month": 4477,
+        "cost_for_expat_usd_per_month": 3321,
+        "rent_1br_center_usd_per_month": 1004,
+        "internet_mbps": 24,
+        "safety_score_0_to_5": 3.9
+      },
+      {
+        "name": "Malmö",
+        "slug": "malmo-sweden",
+        "url": "https://nomads.com/malmo",
+        "overall_score": 2.98,
+        "cost_for_nomad_usd_per_month": 5630,
+        "cost_for_expat_usd_per_month": 3932,
+        "rent_1br_center_usd_per_month": 1030,
+        "internet_mbps": 46,
+        "safety_score_0_to_5": 3.9
+      }
+    ]
+  },
+  "numbeo": {
+    "source": "https://www.numbeo.com/cost-of-living/in/Stockholm?displayCurrency=EUR",
+    "fetched_at": "2026-11-24",
+    "single_person_excl_rent_eur": 1102.8,
+    "rent_1br_center_eur": 1406.46,
+    "rent_1br_outside_eur": 933.04,
+    "utilities_basic_eur": null,
+    "internet_60mbps_eur": null,
+    "inexpensive_meal_eur": null
+  }
 }
