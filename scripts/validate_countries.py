@@ -30,6 +30,9 @@ def validate_file(path: str) -> tuple[list[str], list[str]]:
     except json.JSONDecodeError as exc:
         return [f"{name}: invalid JSON ({exc})"], []
 
+    if not isinstance(data, dict):
+        return [f"{name}: top-level JSON value must be an object"], []
+
     for key in REQUIRED_KEYS:
         if key not in data:
             errors.append(f"{name}: missing required key '{key}'")
